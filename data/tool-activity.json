@@ -3,7 +3,7 @@
     "license": "GPL-3.0",
     "archived": false,
     "last_commit": "2026-11-20",
-    "stars": 16929,
+    "stars": 16933,
     "release": {
       "tag": "3.1.7",
       "date": "2026-06-25"
@@ -17,7 +17,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "last_commit": "2026-12-12",
-    "stars": 13142,
+    "stars": 13147,
     "release": {
       "tag": "v5.38.0",
       "date": "2026-10-28"
@@ -27,7 +27,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "last_commit": "2026-12-15",
-    "stars": 13468,
+    "stars": 13473,
     "release": {
       "tag": "v0.122.1",
       "date": "2026-11-18"
@@ -40,8 +40,8 @@
   "aquasecurity/trivy": {
     "license": "Apache-2.0",
     "archived": false,
-    "last_commit": "2026-12-15",
-    "stars": 40256,
+    "last_commit": "2026-12-16",
+    "stars": 40289,
     "release": {
       "tag": "v0.77.0",
       "date": "2026-12-01"
@@ -55,7 +55,7 @@
     "license": "NOASSERTION",
     "archived": false,
     "last_commit": "2026-12-15",
-    "stars": 14009,
+    "stars": 14015,
     "release": {
       "tag": "1.4.5",
       "date": "2026-07-18"
@@ -65,7 +65,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "last_commit": "2026-12-11",
-    "stars": 4115,
+    "stars": 4114,
     "release": {
       "tag": "v3.8.1",
       "date": "2026-10-02"
@@ -79,7 +79,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "last_commit": "2026-12-15",
-    "stars": 3409,
+    "stars": 3411,
     "release": {
       "tag": "v4.31.0",
       "date": "2026-11-23"
@@ -93,7 +93,7 @@
     "license": "MIT",
     "archived": false,
     "last_commit": "2026-12-15",
-    "stars": 16109,
+    "stars": 16128,
     "release": {
       "tag": "v1.8.3",
       "date": "2026-12-07"
@@ -107,7 +107,7 @@
     "license": "AGPL-3.0",
     "archived": false,
     "last_commit": "2026-12-13",
-    "stars": 72659,
+    "stars": 72715,
     "release": {
       "tag": "1.37.5",
       "date": "2026-11-01"
@@ -141,7 +141,7 @@
     "license": "NOASSERTION",
     "archived": false,
     "last_commit": "2026-12-14",
-    "stars": 19258,
+    "stars": 19266,
     "release": {
       "tag": "1.1.1",
       "date": "2026-08-15"
@@ -155,7 +155,7 @@
     "license": "GPL-3.0",
     "archived": false,
     "last_commit": "2026-12-15",
-    "stars": 12395,
+    "stars": 12397,
     "release": {
       "tag": "v0.43.0",
       "date": "2026-11-17"
@@ -169,7 +169,7 @@
     "license": "MIT",
     "archived": false,
     "last_commit": "2026-10-23",
-    "stars": 31833,
+    "stars": 31844,
     "release": {
       "tag": "v8.30.1",
       "date": "2026-03-21"
@@ -178,22 +178,22 @@
   "google/osv-scanner": {
     "license": "Apache-2.0",
     "archived": false,
-    "last_commit": "2026-12-15",
-    "stars": 11782,
+    "last_commit": "2026-12-16",
+    "stars": 11788,
     "release": {
       "tag": "v2.7.1",
       "date": "2026-11-09"
     },
     "scorecard": {
       "score": 8.6,
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     }
   },
   "kenryu42/cc-safety-net": {
     "license": "MIT",
     "archived": false,
     "last_commit": "2026-12-13",
-    "stars": 2236,
+    "stars": 2242,
     "release": {
       "tag": "v2.9.6",
       "date": "2026-12-12"
@@ -203,7 +203,7 @@
     "license": "MIT",
     "archived": false,
     "last_commit": "2026-12-14",
-    "stars": 95583,
+    "stars": 95619,
     "release": {
       "tag": "2.5.13",
       "date": "2026-12-01"
@@ -227,7 +227,7 @@
     "license": "LGPL-2.1",
     "archived": false,
     "last_commit": "2026-12-15",
-    "stars": 3511,
+    "stars": 3517,
     "release": {
       "tag": "v2.1.0",
       "date": "2026-11-25"
@@ -237,7 +237,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "last_commit": "2026-12-08",
-    "stars": 5925,
+    "stars": 5927,
     "release": {
       "tag": "v5.7.0",
       "date": "2026-11-19"
@@ -251,7 +251,7 @@
     "license": "AGPL-3.0",
     "archived": false,
     "last_commit": "2026-12-10",
-    "stars": 6272,
+    "stars": 6275,
     "release": {
       "tag": "v5.19.0",
       "date": "2026-12-10"
@@ -265,7 +265,7 @@
     "license": "MIT",
     "archived": false,
     "last_commit": "2026-12-14",
-    "stars": 33798,
+    "stars": 33822,
     "release": {
       "tag": "v3.11.1",
       "date": "2026-08-08"
@@ -278,22 +278,22 @@
   "renovatebot/renovate": {
     "license": "AGPL-3.0",
     "archived": false,
-    "last_commit": "2026-12-15",
-    "stars": 23512,
+    "last_commit": "2026-12-16",
+    "stars": 23526,
     "release": {
       "tag": "45.38.0",
       "date": "2026-12-15"
     },
     "scorecard": {
       "score": 7.5,
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     }
   },
   "restic/restic": {
     "license": "BSD-2-Clause",
     "archived": false,
     "last_commit": "2026-12-08",
-    "stars": 37880,
+    "stars": 37894,
     "release": {
       "tag": "v0.20.0",
       "date": "2026-11-19"
@@ -307,7 +307,7 @@
     "license": "LGPL-2.1",
     "archived": false,
     "last_commit": "2026-12-10",
-    "stars": 18347,
+    "stars": 18355,
     "release": {
       "tag": "v1.189.0",
       "date": "2026-12-09"
@@ -317,7 +317,7 @@
     "license": "GPL-2.0",
     "archived": false,
     "last_commit": "2026-12-15",
-    "stars": 9342,
+    "stars": 9341,
     "release": {
       "tag": "v3.2.5",
       "date": "2026-11-04"
@@ -326,8 +326,8 @@
   "trufflesecurity/trufflehog": {
     "license": "AGPL-3.0",
     "archived": false,
-    "last_commit": "2026-12-14",
-    "stars": 30077,
+    "last_commit": "2026-12-16",
+    "stars": 30084,
     "release": {
       "tag": "v3.100.1",
       "date": "2026-11-23"
@@ -341,7 +341,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "last_commit": "2026-12-14",
-    "stars": 16482,
+    "stars": 16485,
     "release": {
       "tag": "v2.17.1",
       "date": "2026-11-29"
@@ -355,7 +355,7 @@
     "license": "MIT",
     "archived": false,
     "last_commit": "2026-12-15",
-    "stars": 7322,
+    "stars": 7330,
     "release": {
       "tag": "v1.33.1",
       "date": "2026-11-22"
