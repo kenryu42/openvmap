@@ -3,7 +3,7 @@
     "license": "GPL-3.0",
     "archived": false,
     "last_commit": "2026-11-20",
-    "stars": 17026,
+    "stars": 17036,
     "release": {
       "tag": "3.1.7",
       "date": "2026-06-25"
@@ -17,7 +17,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "last_commit": "2026-12-23",
-    "stars": 13213,
+    "stars": 13220,
     "release": {
       "tag": "v5.38.0",
       "date": "2026-10-28"
@@ -26,8 +26,8 @@
   "anchore/grype": {
     "license": "Apache-2.0",
     "archived": false,
-    "last_commit": "2026-12-24",
-    "stars": 13537,
+    "last_commit": "2026-12-25",
+    "stars": 13545,
     "release": {
       "tag": "v0.124.0",
       "date": "2026-12-17"
@@ -40,8 +40,8 @@
   "aquasecurity/trivy": {
     "license": "Apache-2.0",
     "archived": false,
-    "last_commit": "2026-12-24",
-    "stars": 41357,
+    "last_commit": "2026-12-25",
+    "stars": 41382,
     "release": {
       "tag": "v0.77.0",
       "date": "2026-12-01"
@@ -55,17 +55,21 @@
     "license": "NOASSERTION",
     "archived": false,
     "last_commit": "2026-12-23",
-    "stars": 14115,
+    "stars": 14135,
     "release": {
       "tag": "1.4.5",
       "date": "2026-07-18"
+    },
+    "scorecard": {
+      "score": 6.5,
+      "date": "2026-11-30"
     }
   },
   "corazawaf/coraza": {
     "license": "Apache-2.0",
     "archived": false,
     "last_commit": "2026-12-21",
-    "stars": 4139,
+    "stars": 4145,
     "release": {
       "tag": "v3.9.0",
       "date": "2026-12-21"
@@ -79,7 +83,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "last_commit": "2026-12-23",
-    "stars": 3427,
+    "stars": 3429,
     "release": {
       "tag": "v4.32.0",
       "date": "2026-12-22"
@@ -93,7 +97,7 @@
     "license": "MIT",
     "archived": false,
     "last_commit": "2026-12-23",
-    "stars": 16313,
+    "stars": 16328,
     "release": {
       "tag": "v1.8.3",
       "date": "2026-12-07"
@@ -107,7 +111,7 @@
     "license": "AGPL-3.0",
     "archived": false,
     "last_commit": "2026-12-24",
-    "stars": 73251,
+    "stars": 73305,
     "release": {
       "tag": "1.38.0",
       "date": "2026-12-20"
@@ -141,7 +145,7 @@
     "license": "NOASSERTION",
     "archived": false,
     "last_commit": "2026-12-23",
-    "stars": 19353,
+    "stars": 19363,
     "release": {
       "tag": "1.1.1",
       "date": "2026-08-15"
@@ -155,7 +159,7 @@
     "license": "GPL-3.0",
     "archived": false,
     "last_commit": "2026-12-24",
-    "stars": 12402,
+    "stars": 12404,
     "release": {
       "tag": "v0.43.0",
       "date": "2026-11-17"
@@ -169,7 +173,7 @@
     "license": "MIT",
     "archived": false,
     "last_commit": "2026-10-23",
-    "stars": 32107,
+    "stars": 32140,
     "release": {
       "tag": "v8.30.1",
       "date": "2026-03-21"
@@ -179,7 +183,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "last_commit": "2026-12-23",
-    "stars": 11873,
+    "stars": 11877,
     "release": {
       "tag": "v2.8.1",
       "date": "2026-12-22"
@@ -192,8 +196,8 @@
   "kenryu42/cc-safety-net": {
     "license": "MIT",
     "archived": false,
-    "last_commit": "2026-12-24",
-    "stars": 2288,
+    "last_commit": "2026-12-25",
+    "stars": 2291,
     "release": {
       "tag": "v2.11.1",
       "date": "2026-12-24"
@@ -203,7 +207,7 @@
     "license": "MIT",
     "archived": false,
     "last_commit": "2026-12-24",
-    "stars": 95902,
+    "stars": 95928,
     "release": {
       "tag": "2.5.13",
       "date": "2026-12-01"
@@ -213,7 +217,7 @@
     "license": "AGPL-3.0",
     "archived": false,
     "last_commit": "2026-12-06",
-    "stars": 3814,
+    "stars": 3815,
     "release": {
       "tag": "7.0.1",
       "date": "2026-12-06"
@@ -227,7 +231,7 @@
     "license": "LGPL-2.1",
     "archived": false,
     "last_commit": "2026-12-24",
-    "stars": 3555,
+    "stars": 3557,
     "release": {
       "tag": "v2.2.0",
       "date": "2026-12-16"
@@ -237,21 +241,21 @@
     "license": "Apache-2.0",
     "archived": false,
     "last_commit": "2026-12-22",
-    "stars": 5966,
+    "stars": 5968,
     "release": {
       "tag": "v5.7.0",
       "date": "2026-11-19"
     },
     "scorecard": {
       "score": 8.6,
-      "date": "2026-12-22"
+      "date": "2026-12-26"
     }
   },
   "passbolt/passbolt_api": {
     "license": "AGPL-3.0",
     "archived": false,
     "last_commit": "2026-12-10",
-    "stars": 6289,
+    "stars": 6291,
     "release": {
       "tag": "v5.19.0",
       "date": "2026-12-10"
@@ -265,7 +269,7 @@
     "license": "MIT",
     "archived": false,
     "last_commit": "2026-12-24",
-    "stars": 34014,
+    "stars": 34021,
     "release": {
       "tag": "v3.11.1",
       "date": "2026-08-08"
@@ -278,22 +282,22 @@
   "renovatebot/renovate": {
     "license": "AGPL-3.0",
     "archived": false,
-    "last_commit": "2026-12-25",
-    "stars": 23644,
+    "last_commit": "2026-12-26",
+    "stars": 23649,
     "release": {
-      "tag": "45.51.2",
-      "date": "2026-12-25"
+      "tag": "45.54.0",
+      "date": "2026-12-26"
     },
     "scorecard": {
-      "score": 7.5,
-      "date": "2026-12-25"
+      "score": 7.3,
+      "date": "2026-12-26"
     }
   },
   "restic/restic": {
     "license": "BSD-2-Clause",
     "archived": false,
     "last_commit": "2026-12-24",
-    "stars": 38179,
+    "stars": 38205,
     "release": {
       "tag": "v0.20.0",
       "date": "2026-11-19"
@@ -307,7 +311,7 @@
     "license": "LGPL-2.1",
     "archived": false,
     "last_commit": "2026-12-17",
-    "stars": 18488,
+    "stars": 18505,
     "release": {
       "tag": "v1.190.0",
       "date": "2026-12-17"
@@ -316,8 +320,8 @@
   "testssl/testssl.sh": {
     "license": "GPL-2.0",
     "archived": false,
-    "last_commit": "2026-12-21",
-    "stars": 9349,
+    "last_commit": "2026-12-25",
+    "stars": 9350,
     "release": {
       "tag": "v3.2.5",
       "date": "2026-11-04"
@@ -327,7 +331,7 @@
     "license": "AGPL-3.0",
     "archived": false,
     "last_commit": "2026-12-24",
-    "stars": 30329,
+    "stars": 30343,
     "release": {
       "tag": "v3.101.0",
       "date": "2026-12-22"
@@ -341,7 +345,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "last_commit": "2026-12-22",
-    "stars": 16564,
+    "stars": 16574,
     "release": {
       "tag": "v2.17.1",
       "date": "2026-11-29"
@@ -355,7 +359,7 @@
     "license": "MIT",
     "archived": false,
     "last_commit": "2026-12-23",
-    "stars": 7387,
+    "stars": 7390,
     "release": {
       "tag": "v1.33.1",
       "date": "2026-11-22"
